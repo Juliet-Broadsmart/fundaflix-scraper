@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.xlsx
+*.csv
+debug_fail_*.png
+debug_fail_*.html
